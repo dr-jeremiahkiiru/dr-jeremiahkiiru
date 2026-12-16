@@ -2,7 +2,7 @@
 
 I build secure software and investigate the systems that attack it. For more than ten years I have worked across banking, telecommunications and cloud in Kenya, writing production code, testing it adversarially, and reviewing the work of others. I hold a PhD in Computing and now lecture cybersecurity and software engineering at the University of Nairobi.
 
-**Portfolio:** https://dr-jeremiahkiiru.github.io/jeremiah-kiru-portfolio/ · **CV:** [download from the portfolio](https://dr-jeremiahkiiru.github.io/jeremiah-kiru-portfolio/Jeremiah_Kiiru_CV.pdf) · **ORCID:** [0009-0007-6520-082X](https://orcid.org/0009-0007-6520-082X)
+**Portfolio:** https://dr-jeremiahkiiru.github.io/ · **CV:** [download from the portfolio](https://dr-jeremiahkiiru.github.io/Jeremiah_Kiiru_CV.pdf) · **ORCID:** [0009-0007-6520-082X](https://orcid.org/0009-0007-6520-082X)
 
 ## How I work
 
@@ -46,4 +46,4 @@ Security and software engineering are the same job for me. I design tools that h
 
 ## Get in touch
 
-Open to research collaboration, security and software engineering consulting, and teaching or supervision. The best route is the [portfolio contact section](https://dr-jeremiahkiiru.github.io/jeremiah-kiru-portfolio/#contact) or GitHub issues on any repository above.
+Open to research collaboration, security and software engineering consulting, and teaching or supervision. The best route is the [portfolio contact section](https://dr-jeremiahkiiru.github.io/#contact) or GitHub issues on any repository above.
